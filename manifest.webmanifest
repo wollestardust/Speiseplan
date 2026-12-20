@@ -1,1 +1,1 @@
-{"name": "Unser Speiseplan", "short_name": "Speiseplan", "start_url": "./", "display": "standalone", "theme_color": "#087f78", "background_color": "#fff8f1"}
+{"name": "Unser Speiseplan", "short_name": "Speiseplan", "start_url": "./", "scope": "./", "display": "standalone", "theme_color": "#087f78", "background_color": "#fff8f1"}
